@@ -99,7 +99,7 @@ print(f"ASE Noise Power : {ase[-1]:.2e} W")
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/ebfb6c0d-683f-4ab1-b8cf-36822e1005cd" />
 
 <img width="609" height="393" alt="image" src="https://github.com/user-attachments/assets/961dd742-65af-4305-8f09-0dad1a44b9ea" />
 <img width="609" height="393" alt="image" src="https://github.com/user-attachments/assets/132f9337-5ef8-46f8-b04d-564606789bc2" />
